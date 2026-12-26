@@ -10,7 +10,9 @@ TinyBAI is being designed for on-device use in apps: understanding Bangla, Bangl
 
 Design phase. No model release yet.
 
-The current public TinyBangla release remains separate: https://github.com/Minhazumr/TinyBangla
+## Need a smaller variant?
+
+If your app needs something much smaller today, see TinyBangla, a separate smaller offline Bangla / Banglish / English engine under 2 MB: https://github.com/Minhazumr/TinyBangla
 
 ## Licence
 

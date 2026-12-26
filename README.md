@@ -14,6 +14,8 @@ Design phase. No model release yet.
 
 If your app needs a smaller offline Bangla / Banglish / English transaction specialist today, see TinyBangla, a separate engine under 2 MB for structured transaction parsing: https://github.com/Minhazumr/TinyBangla
 
+Its best parts: 1.571 MB shipped assets, structured output that abstains when unsure, personal + store transaction heads, and Python + Kotlin/Android parity.
+
 ## Licence
 
-[Apache-2.0](LICENSE) — free for personal, open-source, and commercial use.
+[Apache-2.0](LICENSE) – free for personal, open-source, and commercial use.

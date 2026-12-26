@@ -10,9 +10,9 @@ TinyBAI is being designed for on-device use in apps: understanding Bangla, Bangl
 
 Design phase. No model release yet.
 
-## Need transaction understanding today?
+## Need a smaller transaction specialist?
 
-If your app needs offline Bangla / Banglish / English transaction and intent understanding today, see TinyBangla, a separate engine under 2 MB for structured transaction parsing: https://github.com/Minhazumr/TinyBangla
+If your app needs a smaller offline Bangla / Banglish / English transaction specialist today, see TinyBangla, a separate engine under 2 MB for structured transaction parsing: https://github.com/Minhazumr/TinyBangla
 
 ## Licence
 

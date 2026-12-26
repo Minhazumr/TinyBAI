@@ -18,4 +18,4 @@ Its best parts: 1.571 MB shipped assets, structured output that abstains when un
 
 ## Licence
 
-[Apache-2.0](LICENSE) – free for personal, open-source, and commercial use.
+[Apache-2.0](LICENSE) — free for personal, open-source, and commercial use.
